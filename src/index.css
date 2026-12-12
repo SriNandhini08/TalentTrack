@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  /* Brand Colors */
+  --color-brand-blue: #1A73E8;
+  --color-brand-blue-dark: #1557B0;
+  --color-brand-blue-light: #E8F1FF;
+  
+  --color-brand-green: #00C49A;
+  --color-brand-teal: #00B8D9;
+  
+  --color-bg-light: #F4F7FC;
+  --color-surface: #FFFFFF;
+  --color-stroke: #E2E8F0;
+  
+  --color-text-primary: #1A1C1E;
+  --color-text-secondary: #4A5568;
+  --color-text-muted: #6B7280;
+  
+  --color-status-warning: #F59E0B;
+  --color-status-error: #EF4444;
+  --color-status-success: #10B981;
+
+  /* Yellow / black identity. Report pages keep the original brand-blue tokens. */
+  --color-ink: #141414;
+  --color-ink-soft: #2A2A2A;
+  --color-gold: #E6B325;
+  --color-gold-deep: #C49212;
+  --color-gold-soft: #F8E7B0;
+  --color-paper: #F7F4EC;
+  --color-paper-2: #EFEADF;
+  --color-line: #E3D9C4;
+
+  /* Shadows */
+  --shadow-brand: 0px 10px 40px rgba(0, 0, 0, 0.06);
+}
+
+@layer base {
+  body {
+    @apply bg-bg-light text-text-secondary font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-text-primary font-semibold tracking-tight font-display;
+  }
+}
+
+@layer utilities {
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+    body {
+      background-color: white !important;
+    }
+    article {
+      break-inside: avoid;
+    }
+    section {
+      break-inside: avoid;
+    }
+    .print\:shadow-none {
+      box-shadow: none !important;
+    }
+    .print\:border-none {
+      border: none !important;
+    }
+  }
+
+  .font-mono-num {
+    font-variant-numeric: tabular-nums;
+    font-family: var(--font-mono, ui-monospace), SFMono-Regular, Consolas, monospace;
+  }
+
+  .vibrant-studio-bg {
+    background-color: #EEF6FF;
+    background-image:
+      radial-gradient(circle at 12% 18%, rgba(59, 130, 246, 0.18) 0%, transparent 38%),
+      radial-gradient(circle at 88% 22%, rgba(239, 68, 68, 0.16) 0%, transparent 36%),
+      radial-gradient(circle at 52% 88%, rgba(250, 204, 21, 0.22) 0%, transparent 42%),
+      radial-gradient(rgba(30, 58, 138, 0.06) 1.25px, transparent 1.25px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 22px 22px;
+  }
+
+  .flashcard-grid-paper {
+    background-color: #fff;
+    background-image:
+      linear-gradient(to right, rgba(37, 99, 235, 0.065) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(37, 99, 235, 0.065) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .flashcards-stage *,
+    .flashcards-stage *::before,
+    .flashcards-stage *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

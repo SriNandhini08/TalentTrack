@@ -1,0 +1,60 @@
+<svg width="560" height="410" viewBox="0 0 560 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="560" height="410" rx="16" fill="#FAF9F5" stroke="#111111" stroke-opacity="0.1" />
+
+  <!-- Stage 01: Understand -->
+  <g transform="translate(28, 28)">
+    <rect width="504" height="96" rx="12" fill="#FFFFFF" stroke="#111111" stroke-opacity="0.14" />
+    <rect x="18" y="18" width="94" height="24" rx="6" fill="#F5C542" />
+    <text x="65" y="34" text-anchor="middle" fill="#111111" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">01 UNDERSTAND</text>
+    <text x="18" y="64" fill="#111111" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700">Build your student profile</text>
+    <text x="18" y="81" fill="#5C5C5C" font-family="DM Sans, sans-serif" font-size="11.5">Gather 5 dimensions in one clear view</text>
+
+    <!-- Mini profile bars -->
+    <rect x="348" y="24" width="134" height="10" rx="5" fill="#111111" />
+    <rect x="348" y="42" width="110" height="10" rx="5" fill="#F5C542" />
+    <rect x="348" y="60" width="122" height="10" rx="5" fill="#111111" fill-opacity="0.2" />
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <path d="M 280 124 V 154" stroke="#111111" stroke-width="1.8" />
+  <path d="M 274 148 L 280 156 L 286 148" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Stage 02: Connect -->
+  <g transform="translate(28, 157)">
+    <rect width="504" height="96" rx="12" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
+    <rect x="18" y="18" width="84" height="24" rx="6" fill="#111111" />
+    <text x="60" y="34" text-anchor="middle" fill="#F5C542" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">02 CONNECT</text>
+    <text x="18" y="64" fill="#111111" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700">Link traits to possibilities</text>
+    <text x="18" y="81" fill="#5C5C5C" font-family="DM Sans, sans-serif" font-size="11.5">See how interests &amp; aptitude combine</text>
+
+    <!-- Mini connection nodes -->
+    <circle cx="360" cy="34" r="10" fill="#111111" />
+    <circle cx="360" cy="64" r="10" fill="#F5C542" />
+    <path d="M 372 34 C 402 34, 402 49, 430 49" stroke="#111111" stroke-width="1.75" />
+    <path d="M 372 64 C 402 64, 402 49, 430 49" stroke="#F5C542" stroke-width="2" />
+    <rect x="434" y="35" width="48" height="28" rx="6" fill="#FFF7DC" stroke="#F5C542" stroke-width="1.5" />
+    <circle cx="458" cy="49" r="5" fill="#111111" />
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M 280 253 V 283" stroke="#111111" stroke-width="1.8" />
+  <path d="M 274 277 L 280 285 L 286 277" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Stage 03: Explore -->
+  <g transform="translate(28, 286)">
+    <rect width="504" height="96" rx="12" fill="#FFFFFF" stroke="#111111" stroke-opacity="0.14" />
+    <rect x="18" y="18" width="84" height="24" rx="6" fill="#F5C542" />
+    <text x="60" y="34" text-anchor="middle" fill="#111111" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">03 EXPLORE</text>
+    <text x="18" y="64" fill="#111111" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700">Investigate practical next steps</text>
+    <text x="18" y="81" fill="#5C5C5C" font-family="DM Sans, sans-serif" font-size="11.5">Choose electives, projects &amp; conversations</text>
+
+    <!-- Mini branching possibilities -->
+    <circle cx="356" cy="48" r="8" fill="#111111" />
+    <path d="M 365 48 L 414 26" stroke="#111111" stroke-opacity="0.4" stroke-width="1.5" />
+    <path d="M 365 48 L 414 48" stroke="#F5C542" stroke-width="2.2" />
+    <path d="M 365 48 L 414 70" stroke="#111111" stroke-opacity="0.4" stroke-width="1.5" />
+    <rect x="416" y="18" width="66" height="16" rx="4" fill="#F7F6F2" stroke="#111111" stroke-opacity="0.15" />
+    <rect x="416" y="40" width="66" height="16" rx="4" fill="#FFF7DC" stroke="#F5C542" stroke-width="1.5" />
+    <rect x="416" y="62" width="66" height="16" rx="4" fill="#F7F6F2" stroke="#111111" stroke-opacity="0.15" />
+  </g>
+</svg>
